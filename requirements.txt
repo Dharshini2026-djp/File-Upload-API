@@ -1,0 +1,22 @@
+# =============================================================================
+# requirements.txt — Python Package Dependencies
+# =============================================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+# =============================================================================
+
+# Web framework
+Flask==3.0.3
+
+# Cross-Origin Resource Sharing support
+Flask-Cors==4.0.1
+
+# MongoDB driver for Python
+pymongo==4.7.3
+
+# Loads .env files into environment variables
+python-dotenv==1.0.1
+
+# Werkzeug is Flask's underlying toolkit (handles secure_filename, etc.)
+# Usually installed automatically with Flask, but pinned here for stability
+Werkzeug==3.0.3
